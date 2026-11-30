@@ -1,0 +1,278 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: #f5f6fc;
+    color: #25243a;
+    min-height: 100vh;
+}
+
+.header {
+    background: linear-gradient(135deg, #272653, #6556c9);
+    color: white;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.header p {
+    color: #d8d5fa;
+    font-size: 15px;
+}
+
+.container {
+    max-width: 1150px;
+    width: 100%;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+
+.form-section,
+.books-section {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 30px rgba(30, 30, 70, 0.05);
+}
+
+h2 {
+    font-size: 23px;
+    color: #29264f;
+    margin-bottom: 8px;
+}
+
+.section-description {
+    font-size: 13px;
+    color: #9695a9;
+    margin-bottom: 23px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e5e5ef;
+    border-radius: 10px;
+    background: #fafaff;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus,
+select:focus {
+    border-color: #7465d5;
+    box-shadow: 0 0 0 3px rgba(116, 101, 213, 0.1);
+}
+
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.checkbox input {
+    width: 17px;
+    height: 17px;
+    accent-color: #6556c9;
+}
+
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 14px 20px;
+    background: #6556c9;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    background: #4d40a8;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.add-button {
+    width: 100%;
+    margin-top: 5px;
+}
+
+.filters {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.books-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.book-card {
+    background: #fafaff;
+    border: 1px solid #ededf5;
+    border-radius: 15px;
+    padding: 22px;
+    transition: 0.25s;
+    min-width: 0;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(40, 35, 100, 0.08);
+    border-color: #c9c3f5;
+}
+
+.book-card h3 {
+    font-size: 18px;
+    color: #37316f;
+    margin-bottom: 16px;
+    overflow-wrap: anywhere;
+}
+
+.book-card p {
+    font-size: 13px;
+    color: #77768c;
+    margin-bottom: 11px;
+    overflow-wrap: anywhere;
+}
+
+.book-card .status {
+    color: #6556c9;
+    font-weight: 600;
+}
+
+
+.book-card button {
+    width: 100%;
+    margin-top: 10px;
+    font-size: 12px;
+    padding: 12px;
+}
+
+.book-card .delete-btn {
+    background: #fff0f0;
+    color: #d94343;
+}
+
+.book-card .delete-btn:hover {
+    background: #d94343;
+    color: white;
+}
+
+
+#message {
+    text-align: center;
+    color: #85849a;
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+
+.load-more {
+    display: block;
+    margin: 25px auto 0;
+    min-width: 190px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #9695a9;
+    font-size: 13px;
+}
+
+
+@media (max-width: 850px) {
+    .books-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filters {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .header {
+        padding: 40px 15px;
+    }
+
+    .header h1 {
+        font-size: 27px;
+    }
+
+    .container {
+        margin: 20px auto;
+        padding: 0 12px;
+    }
+
+    .form-section,
+    .books-section {
+        padding: 20px;
+    }
+
+    .books-list {
+        grid-template-columns: 1fr;
+    }
+
+    .filters {
+        grid-template-columns: 1fr;
+    }
+}
